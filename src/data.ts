@@ -2,6 +2,14 @@ import { Site } from './types';
 
 export const initialSites: Site[] = [
   {
+    id: 'meshbeat-drum-doctor',
+    name: 'MeshBeat USB Drum Doctor',
+    url: 'https://meshbeat.com/drum-doctor/',
+    tags: ['webmidi', 'utility', 'monitor', 'drum'],
+    description:
+      'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
+  },
+  {
     id: 'partykeys',
     name: 'PartyKeys AI',
     url: 'https://partykeys.ai/',
