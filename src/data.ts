@@ -638,6 +638,13 @@ export const initialSites: Site[] = [
     description:
       'Free, metal-first browser backing band with drums, bass, chord accompaniment, scenes and fills. WebMIDI controller mappings and live MIDI output to compatible software or hardware receivers require a supported browser and MIDI permission.',
   },
+  {
+    id: 'notaflow-piano',
+    name: 'NotaFlow',
+    url: 'https://notaflow-piano.web.app',
+    tags: ['piano', 'midi', 'practice', 'training', 'sight-reading'],
+    description: 'An interactive piano sight-reading app with MIDI input, song-based practice and progress tracking.',
+  },
 ];
 
 export const allTags = Array.from(
