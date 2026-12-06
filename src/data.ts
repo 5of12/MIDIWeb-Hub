@@ -918,6 +918,23 @@ export const initialSites: Site[] = [
     description:
       'A browser-based drum kit and setlist manager for the Roland SPD-SX PRO, with MIDI connection controls and backup import.',
   },
+  {
+    id: 'klaviero',
+    name: 'Klaviero',
+    url: 'https://klaviero.com/',
+    tags: [
+      'piano',
+      'practice',
+      'game',
+      'training',
+      'score',
+      'sheet-music',
+      'webmidi',
+      'webaudio',
+    ],
+    description:
+      'Falling-notes piano game for a MIDI keyboard: 4,296 classical charts graded note by note, a wait mode, 0.25x to 4x, either hand alone, and a sheet music view.',
+  },
 ];
 
 export const allTags = Array.from(
