@@ -969,6 +969,23 @@ export const initialSites: Site[] = [
     description:
       'A self-contained jazz, blues and bossa nova piano course: echo, licks, left-hand patterns and whole tunes over a backing band, with scored improvisation and spaced review. Works with the on-screen keyboard or a digital piano over WebMIDI.',
   },
+  {
+    id: 'note-after-note',
+    name: 'Note after Note',
+    url: 'https://noteafternote.com/',
+    tags: [
+      'webmidi',
+      'piano',
+      'guitar',
+      'practice',
+      'training',
+      'score',
+      'sight-reading',
+      'sheet-music',
+    ],
+    description:
+      'Free piano and guitar lessons with interactive scores that listen to you: connect a MIDI keyboard (or use the microphone), play along in wait or tempo mode, 1,690 public-domain pieces, theory and ear training, in 13 languages.',
+  },
 ];
 
 export const allTags = Array.from(
