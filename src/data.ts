@@ -961,6 +961,14 @@ export const initialSites: Site[] = [
     description:
       'Web based MIDI performance sequencer with support for up to two Novation Launchpads. Offline capable. All in a single HTML file.',
   },
+  {
+    id: 'jazzlab',
+    name: 'Jazzlab',
+    url: 'https://samvelkoch.github.io/jazzlab/',
+    tags: ['piano', 'practice', 'training', 'webaudio', 'open-source'],
+    description:
+      'A self-contained jazz, blues and bossa nova piano course: echo, licks, left-hand patterns and whole tunes over a backing band, with scored improvisation and spaced review. Works with the on-screen keyboard or a digital piano over WebMIDI.',
+  },
 ];
 
 export const allTags = Array.from(
