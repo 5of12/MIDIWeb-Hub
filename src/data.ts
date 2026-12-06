@@ -943,6 +943,24 @@ export const initialSites: Site[] = [
     description:
       'Piano lessons, guided practice sessions, and generated Classical-style sight-reading exercises with sheet music and feedback from a connected MIDI keyboard.',
   },
+  {
+    id: 'twin-pad-sequencer',
+    name: 'Twin Pad Sequencer',
+    url: 'https://mark-orion.github.io/Twin-Pad-Sequencer/',
+    tags: [
+      'sequencer',
+      'webmidi',
+      'performance',
+      'open-source',
+      'hardware',
+      'novation',
+      'launchpad',
+      'midi',
+      'offline',
+    ],
+    description:
+      'Web based MIDI performance sequencer with support for up to two Novation Launchpads. Offline capable. All in a single HTML file.',
+  },
 ];
 
 export const allTags = Array.from(
