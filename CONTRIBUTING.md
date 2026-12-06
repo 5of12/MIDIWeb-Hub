@@ -46,6 +46,7 @@ Please try to ensure that submissions are:
 
 - genuinely relevant to WebMIDI
 - publicly accessible
+- usable without an account: visitors must be able to try the site with their own MIDI device, through a demo, trial or free mode, without signing up or giving an email address or other personal data. A video or screenshots don't count as a demo.
 - stable and currently working
 - clearly described
 - tagged sensibly and consistently
@@ -67,6 +68,7 @@ We may choose not to include submissions that are:
 
 - unrelated to WebMIDI
 - broken or inaccessible
+- gated behind a sign-up, email address or other personal data before visitors can try any MIDI features
 - spammy, misleading, or deceptive
 - duplicates of existing entries
 - too lightly described to be useful
