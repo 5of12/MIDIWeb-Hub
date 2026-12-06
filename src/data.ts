@@ -1027,6 +1027,14 @@ export const initialSites: Site[] = [
     description:
       'Learn to read piano notation with a MIDI piano: import a MusicXML score, play it on a scrolling staff, and get note hints, looped passages, and corrections after each attempt.',
   },
+  {
+    id: 'cue-studio-flx2',
+    name: 'Cue Studio',
+    url: 'https://gabriel-cue-studio.gabriel-downey.chatgpt.site',
+    tags: ['dj', 'training', 'practice', 'controller', 'webmidi', 'webaudio'],
+    description:
+      'DJ practice for the DDJ-FLX2 with live MIDI control feedback, timing drills, and optional button-light guidance.',
+  },
 ];
 
 export const allTags = Array.from(
