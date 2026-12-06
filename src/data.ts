@@ -1010,6 +1010,23 @@ export const initialSites: Site[] = [
     description:
       'Free 8x8 drum pad grid with 49 drum sounds for a Novation Launchpad, Akai APC mini or any pad controller, with lit pads over MIDI and a one-button looper.',
   },
+  {
+    id: 'pianissimo',
+    name: 'Pianissimo',
+    url: 'https://skeithtan.github.io/pianissimo/',
+    tags: [
+      'piano',
+      'training',
+      'practice',
+      'sight-reading',
+      'score',
+      'sheet-music',
+      'webaudio',
+      'webmidi',
+    ],
+    description:
+      'Learn to read piano notation with a MIDI piano: import a MusicXML score, play it on a scrolling staff, and get note hints, looped passages, and corrections after each attempt.',
+  },
 ];
 
 export const allTags = Array.from(
