@@ -910,6 +910,14 @@ export const initialSites: Site[] = [
     description:
       'Chordboard is a web-based chord pad app. Build and assign custom chords to a pad and play external gear over USB.',
   },
+  {
+    id: 'padmap',
+    name: 'PadMap — Drum Kits & Setlists',
+    url: 'https://rhythm-pad-master.lovable.app/',
+    tags: ['drum', 'hardware', 'midi', 'utility', 'setlist'],
+    description:
+      'A browser-based drum kit and setlist manager for the Roland SPD-SX PRO, with MIDI connection controls and backup import.',
+  },
 ];
 
 export const allTags = Array.from(
