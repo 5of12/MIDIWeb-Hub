@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'StepWise Piano is a free website for learning piano on your own. Connect a MIDI keyboard for real-time note checking as you practice built-in pieces, import your own MusicXML scores, or try generated sight-reading exercises. Without MIDI, you can study music theory, play note-reading and rhythm games, and do ear training and pitch-matching exercises.',
   },
+  {
+    id: 'meshbeat-drum-doctor',
+    name: 'MeshBeat USB Drum Doctor',
+    url: 'https://meshbeat.com/drum-doctor/',
+    tags: ['webmidi', 'utility', 'monitor', 'drum'],
+    description:
+      'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
+  },
 ];
 
 export const allTags = Array.from(
