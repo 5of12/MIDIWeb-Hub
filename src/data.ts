@@ -986,6 +986,14 @@ export const initialSites: Site[] = [
     description:
       'Free piano and guitar lessons with interactive scores that listen to you: connect a MIDI keyboard (or use the microphone), play along in wait or tempo mode, 1,690 public-domain pieces, theory and ear training, in 13 languages.',
   },
+  {
+    id: 'minicontrol',
+    name: 'minicontrol',
+    url: 'https://minicontrol.keyandcable.com/',
+    tags: ['synth', 'webaudio', 'minichord', 'midi', 'chord'],
+    description:
+      'A website which allows a minichord synth to be played through a phone speaker. minichord created by Ben Poilve, minicontrol created by keyandcableco.',
+  },
 ];
 
 export const allTags = Array.from(
