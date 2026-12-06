@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
   },
+  {
+    id: 'midistudio',
+    name: 'MidiStudio',
+    url: 'https://axysar.github.io/midistudio/',
+    tags: ['webmidi', 'utility', 'monitor', 'controller'],
+    description:
+      'Browser MIDI monitor that matches note and channel labels to your DAW, shows incoming bytes, and builds control surfaces with macros and CC faders.',
+  },
 ];
 
 export const allTags = Array.from(
