@@ -935,6 +935,14 @@ export const initialSites: Site[] = [
     description:
       'Falling-notes piano game for a MIDI keyboard: 4,296 classical charts graded note by note, a wait mode, 0.25x to 4x, either hand alone, and a sheet music view.',
   },
+  {
+    id: 'piano-boss-battles',
+    name: 'Piano Boss Battles',
+    url: 'https://www.pianobossbattles.com/',
+    tags: ['piano', 'practice', 'training', 'sightread', 'webmidi'],
+    description:
+      'Piano lessons, guided practice sessions, and generated Classical-style sight-reading exercises with sheet music and feedback from a connected MIDI keyboard.',
+  },
 ];
 
 export const allTags = Array.from(
