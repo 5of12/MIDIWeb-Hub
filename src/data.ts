@@ -902,6 +902,14 @@ export const initialSites: Site[] = [
     description:
       'Piano practice companion for any USB-MIDI keyboard: live chord detection, notes in treble and bass clef, a scrolling score, recording with loop detection, metronome and built-in synth sounds for headphone practice.',
   },
+  {
+    id: 'chordboard',
+    name: 'Chordboard',
+    url: 'https://simoncoudeville.github.io/chordboard/',
+    tags: ['chords', 'scales', 'midi', 'usb', 'keyboard'],
+    description:
+      'Chordboard is a web-based chord pad app. Build and assign custom chords to a pad and play external gear over USB.',
+  },
 ];
 
 export const allTags = Array.from(
