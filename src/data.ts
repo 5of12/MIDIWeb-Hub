@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
   },
+  {
+    id: 'music-and-beats-chord-finder',
+    name: 'Music & Beats MIDI Chord Finder',
+    url: 'https://musicandbeats.com/practice-tools.html#midi',
+    tags: ['webmidi', 'chords', 'piano', 'education', 'utility'],
+    description:
+      'Connect a MIDI keyboard to identify held notes, triads, inversions and common seventh chords in the browser. Try the note buttons without a controller or practise with a metronome. No account required.',
+  },
 ];
 
 export const allTags = Array.from(
