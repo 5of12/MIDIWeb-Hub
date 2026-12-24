@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
   },
+  {
+    id: 'miditakt',
+    name: 'MidiTakt',
+    url: 'https://miditakt.pages.dev/',
+    tags: ['sequencer', 'generative', 'modular', 'drum', 'chord', 'webmidi'],
+    description:
+      'A modular MIDI sequencer and groovebox in the browser. Build Tracks from modules (step sequencer, Turing machine, arpeggiator, chord progressions, drums, scales, function generators), patch them with cables and play your synths over Web MIDI. Free, no account; runs on the iPad in MIDIWeb Browser too. Does not generate sound.',
+  },
 ];
 
 export const allTags = Array.from(
