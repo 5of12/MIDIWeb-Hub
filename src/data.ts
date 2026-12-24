@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
   },
+  {
+    id: 'drumito',
+    name: 'Drumito',
+    url: 'https://drumito.com',
+    tags: ['drums', 'piano', 'midi', 'practice', 'training', 'game'],
+    description:
+      'Practice drums and piano with a MIDI kit or keyboard and see every note marked early, late or on time. Courses, play-along tracks, drum games and an exercise editor. The home page demo needs no account.',
+  },
 ];
 
 export const allTags = Array.from(
