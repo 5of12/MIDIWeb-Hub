@@ -1051,6 +1051,14 @@ export const initialSites: Site[] = [
     description:
       'Free browser MIDI monitor for electronic drums. Inspect incoming note and velocity messages, check pedal activity, and download a local diagnostic report. Does not generate sound.',
   },
+  {
+    id: 'pearno',
+    name: 'Pearno',
+    url: 'https://pearno.ez.run/',
+    tags: ['piano', 'practice', 'training', 'playback', '3d', 'webaudio'],
+    description:
+      'Piano play-along on a 3D grand piano: connect a MIDI keyboard, follow the falling notes with suggested fingering, and practise each hand with a mode that waits for the right key. Opens MIDI and MusicXML files. Free pieces play without an account; some transcribed performances are paid.',
+  },
 ];
 
 export const allTags = Array.from(
