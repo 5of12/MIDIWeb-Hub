@@ -249,6 +249,13 @@ export const initialSites: Site[] = [
       'A versatile and easy-to-use on-screen virtual piano keyboard.',
   },
   {
+    id: 'clearerpiano',
+    name: 'ClearerPiano',
+    url: 'https://piano.clearerenglish.com/',
+    tags: ['piano', 'practice', 'training', 'webmidi'],
+    description: 'Practice on a connected MIDI keyboard and review missed notes and timing bar by bar. Free to use without an account.',
+  },
+  {
     id: 'piano-trainer-studio',
     name: 'Piano Trainer Studio',
     url: 'https://pianotrainerstudio.com',
