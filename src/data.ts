@@ -1076,6 +1076,14 @@ export const initialSites: Site[] = [
     description:
       'Piano play-along on a 3D grand piano: connect a MIDI keyboard, follow the falling notes with suggested fingering, and practise each hand with a mode that waits for the right key. Opens MIDI and MusicXML files. Free pieces play without an account; some transcribed performances are paid.',
   },
+  {
+    id: 'notecascade',
+    name: 'NoteCascade',
+    url: 'https://notecascade.com/',
+    tags: ['piano', 'practice', 'training', 'sightread', 'score', 'webmidi'],
+    description:
+      'Piano practice with a MIDI keyboard: open a piece from the free library or your own MIDI or MusicXML file, as sheet music or falling notes, and the app waits for the right key. A metronome mode marks early and late notes, and there are sight-reading exercises. No account needed to play; turning photos, PDF pages and recordings into notes uses credits.',
+  },
 ];
 
 export const allTags = Array.from(
