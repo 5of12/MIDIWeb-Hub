@@ -1044,6 +1044,23 @@ export const initialSites: Site[] = [
       'StepWise Piano is a free website for learning piano on your own. Connect a MIDI keyboard for real-time note checking as you practice built-in pieces, import your own MusicXML scores, or try generated sight-reading exercises. Without MIDI, you can study music theory, play note-reading and rhythm games, and do ear training and pitch-matching exercises.',
   },
   {
+    id: 'skiff-editor',
+    name: 'Skiff Editor',
+    url: 'https://illuminus5.github.io/skiff/webapp/editor/',
+    tags: [
+      'hardware',
+      'editor',
+      'sysex',
+      'librarian',
+      'sequencer',
+      'firmware',
+      'drum',
+      'webmidi',
+    ],
+    description:
+      'Browser editor for the open-source Skiff firmware on the M-VAVE FM-1 and SMK-37 drum machines. Sound editing for every engine, pattern and song management, backups, and firmware updates over USB MIDI, plus a live mirror of the unit screen and a browser demo of the whole instrument.',
+  },
+  {
     id: 'meshbeat-drum-doctor',
     name: 'MeshBeat USB Drum Doctor',
     url: 'https://meshbeat.com/drum-doctor/',
