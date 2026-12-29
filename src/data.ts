@@ -1076,6 +1076,14 @@ export const initialSites: Site[] = [
     description:
       'Piano play-along on a 3D grand piano: connect a MIDI keyboard, follow the falling notes with suggested fingering, and practise each hand with a mode that waits for the right key. Opens MIDI and MusicXML files. Free pieces play without an account; some transcribed performances are paid.',
   },
+  {
+    id: 'elemusic',
+    name: 'eleMusic Free MIDI Studio',
+    url: 'https://elemusic.studio/',
+    tags: ['webmidi', 'sequencer', 'editor', 'sheet-music', 'practice'],
+    description:
+      'Play a MIDI keyboard, edit tracks in a piano roll and on the staff, and rehearse individual parts of a score. The browser editor is free and requires no account.',
+  },
 ];
 
 export const allTags = Array.from(
