@@ -2,6 +2,86 @@ import { Site } from './types';
 
 export const initialSites: Site[] = [
   {
+    id: 'rafael-piano-dreams-apps',
+    name: 'Piano Dreams Web Apps',
+    url: 'https://rafgim2.github.io/DREAMWEBAPPS/',
+    tags: ['collection', 'piano', 'training', 'performance', 'webmidi'],
+    description:
+      'A multilingual collection of browser-based piano learning, performance and Web MIDI tools, with direct links to each app.',
+  },
+  {
+    id: 'rafael-dream-it-1',
+    name: 'Dream IT 1.0',
+    url: 'https://rafgim.github.io/',
+    tags: ['piano', 'performance', 'midi', 'webmidi', 'playback'],
+    description:
+      'Load a MIDI file and perform its notes in your own timing and expression using a connected MIDI keyboard.',
+  },
+  {
+    id: 'rafael-dream-it-2',
+    name: 'Dream IT 2.0',
+    url: 'https://rafgim2.github.io/dreamit.html',
+    tags: ['piano', 'performance', 'musicxml', 'score', 'webmidi'],
+    description:
+      'Perform MusicXML sheet music using a connected MIDI keyboard while controlling timing and dynamics yourself.',
+  },
+  {
+    id: 'rafael-dreamsync',
+    name: 'DreamSync',
+    url: 'https://rafgim2.github.io/DreamSync/',
+    tags: ['piano', 'chord', 'training', 'practice', 'webmidi'],
+    description:
+      'Measure the timing differences between notes in MIDI chords to practice finger synchronization.',
+  },
+  {
+    id: 'rafael-dreamdynamics',
+    name: 'DreamDynamics',
+    url: 'https://rafgim2.github.io/DreamDynamics/',
+    tags: ['piano', 'practice', 'training', 'webmidi'],
+    description:
+      'Practice dynamic control with a connected MIDI keyboard and receive feedback on note velocities.',
+  },
+  {
+    id: 'rafael-dreamjazz',
+    name: 'DreamJazz',
+    url: 'https://rafgim2.github.io/DreamJazz/',
+    tags: ['piano', 'scales', 'chord', 'performance', 'webmidi'],
+    description:
+      'Remap MIDI keyboard notes to selected scales and chords for improvisation.',
+  },
+  {
+    id: 'rafael-dreamshadows',
+    name: 'DreamShadows',
+    url: 'https://rafgim2.github.io/DreamShadows/',
+    tags: ['piano', 'performance', 'utility', 'webmidi'],
+    description:
+      'Create MIDI echoes and harmonies by duplicating notes with adjustable delay, interval and velocity.',
+  },
+  {
+    id: 'rafael-midi-pass',
+    name: 'MIDI Pass',
+    url: 'https://rafgim2.github.io/MIDIPASS/',
+    tags: ['utility', 'midi', 'webmidi', 'controller'],
+    description:
+      'Route incoming MIDI messages from a selected input to a selected MIDI output in the browser.',
+  },
+  {
+    id: 'rafael-dreampitch',
+    name: 'DreamPitch',
+    url: 'https://rafgim2.github.io/DreamPitch/',
+    tags: ['piano', 'training', 'practice', 'game', 'webmidi'],
+    description:
+      'Identify piano notes in ten-question ear-training rounds with MIDI keyboard input and output.',
+  },
+  {
+    id: 'rafael-dreamecho',
+    name: 'DreamEcho',
+    url: 'https://rafgim2.github.io/DreamEchoroom/',
+    tags: ['piano', 'performance', 'collaboration', 'webmidi'],
+    description:
+      'Share live MIDI performances with a remote partner in a PIN-based room with video and audio.',
+  },
+  {
     id: 'wednesday',
     name: 'wednesday',
     url: 'https://hyrfilm.github.io/wednesday',
