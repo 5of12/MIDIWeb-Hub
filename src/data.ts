@@ -2,6 +2,14 @@ import { Site } from './types';
 
 export const initialSites: Site[] = [
   {
+    id: 'rafael-piano-dreams-apps',
+    name: 'Piano Dreams Web Apps',
+    url: 'https://rafgim2.github.io/DREAMWEBAPPS/',
+    tags: ['collection', 'piano', 'training', 'performance', 'webmidi'],
+    description:
+      'A multilingual collection of browser-based piano learning, performance and Web MIDI tools, with direct links to each app.',
+  },
+  {
     id: 'rafael-dream-it-1',
     name: 'Dream IT 1.0',
     url: 'https://rafgim.github.io/',
