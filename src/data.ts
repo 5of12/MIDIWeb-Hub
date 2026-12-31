@@ -1076,6 +1076,14 @@ export const initialSites: Site[] = [
     description:
       'Piano play-along on a 3D grand piano: connect a MIDI keyboard, follow the falling notes with suggested fingering, and practise each hand with a mode that waits for the right key. Opens MIDI and MusicXML files. Free pieces play without an account; some transcribed performances are paid.',
   },
+  {
+    id: 'piper',
+    name: 'Piper Midihub Workbench',
+    url: 'https://diab0lus.github.io/piper/piper.html',
+    tags: ['webmidi', 'editor', 'monitor', 'hardware', 'webaudio'],
+    description:
+      'Build and test Blokas Midihub presets with or without the hardware. Route a MIDI controller to the built-in synth or external gear and trace messages through each pipe. ChatGPT and Claude can also help build and edit presets.',
+  },
 ];
 
 export const allTags = Array.from(
