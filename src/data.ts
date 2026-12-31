@@ -1076,6 +1076,14 @@ export const initialSites: Site[] = [
     description:
       'Piano play-along on a 3D grand piano: connect a MIDI keyboard, follow the falling notes with suggested fingering, and practise each hand with a mode that waits for the right key. Opens MIDI and MusicXML files. Free pieces play without an account; some transcribed performances are paid.',
   },
+  {
+    id: 'tap-duel',
+    name: 'Tap Duel',
+    url: 'https://www.blackravenai.com/apps/circuit-quest/warm-ups/tap-duel/',
+    tags: ['webmidi', 'training', 'practice', 'game'],
+    description:
+      'Echo four notes on a MIDI keyboard or drum pad. Compare the three gaps in milliseconds, see whether the final tap was early or late, or pass the challenge to a second player.',
+  },
 ];
 
 export const allTags = Array.from(
